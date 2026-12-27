@@ -1,11 +1,11 @@
 # SPDX-FileCopyrightText: 2025 Nextcloud GmbH and Nextcloud contributors
 # SPDX-License-Identifier: MIT
-56cf6e8b165be4343be41f47c1e79a9c dependabot-approve-merge.yml
-2581a67c5bcdcd570427e6d51db767d7 fixup.yml
-80a58e5584612def0e751fcfb7669814 lint-info-xml.yml
-a674b6e725bcbc1064f7b68c678a2df6 lint-php-cs.yml
-6078222f7c61540504fa9892729f4a04 lint-php.yml
-d17de282ccd37f12a5fd78d68a74df96 phpunit-sqlite.yml
-fb5b97180b546fb4f5e489799f48bf19 psalm-matrix.yml
-9dc6b717be0006fc7974a50351686fd7 sync-workflow-templates.yml
-92e22ed25d7d25df0eefbb165550eb0f update-nextcloud-ocp-matrix.yml
+9dad14cb3593202357410f219a1e1e1d dependabot-approve-merge.yml
+0ff0efd6f3f30dba409986cfa0855be3 fixup.yml
+6c63eedb9f4175449690e032773cc308 lint-info-xml.yml
+e51c2e19a3f71eb21dbe34048aa33d86 lint-php-cs.yml
+5876e5c57a6f6df7d13e1754960f1dea lint-php.yml
+822b8e689f3140df74e7a711745cf55e phpunit-sqlite.yml
+dde62e8cd5c812f023244b41d2427136 psalm-matrix.yml
+b98678f4eb572e57fe3e06eee6196b0c sync-workflow-templates.yml
+557bf5277690e74e646bb70a789811f6 update-nextcloud-ocp-matrix.yml
